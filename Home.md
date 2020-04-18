@@ -13,6 +13,7 @@
     $> npm run build
     $> npm publish
     ```
+4. [optional] `git tag {VERSION} && git push --tags`
 
 Good output:
 
